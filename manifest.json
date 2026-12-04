@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3070,
-      "sha256": "c9e86f06f616dc99feaf051fd27948832e980c7748826a0e5a828728e1cc2bc7"
+      "bytes": 2889,
+      "sha256": "4d802675a6ffbfded9881f16e0ee8d44feec19c73123de3873e59fe63c37d4c0"
     },
     {
       "path": "projects/opamp-optimization/.gitignore",
@@ -231,14 +231,9 @@
       "sha256": "a47d2b39cdc3b7742aa7b74b68401f2215dea9949a33625cd699d80919596a26"
     },
     {
-      "path": "reports/CIS/4-bit CMOS Image Sensor.pdf",
-      "bytes": 7658271,
-      "sha256": "b330e21745d34234215059fd1c7ffda4b1310605e1171bb5101732cebab7d1bd"
-    },
-    {
-      "path": "reports/CIS/5-bit CMOS Image Sensor.pdf",
-      "bytes": 1992644,
-      "sha256": "97667bc155acbe1f5e88a42351ce954db28b48d236e2c0fd7bf26ef8b2705664"
+      "path": "reports/CIS/CMOS Image Sensor Design.pdf",
+      "bytes": 15486536,
+      "sha256": "40b6fcdd5873cda28d1d9df78694e6e4ff75026154dcc46568432ca86af0ce32"
     },
     {
       "path": "reports/Digital/Advanced FSM Design.pdf",
