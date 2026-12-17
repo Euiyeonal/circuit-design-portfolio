@@ -16,10 +16,3 @@
 | Electronic Circuit Design and Lab. | Network Transfer Function Analysis | KVL·KCL과 임피던스를 이용한 전달함수 유도 및 Cadence 검증 | [PDF](reports/Electronic/Network%20Transfer%20Function%20Analysis.pdf) |
 | Electronic Circuit Design and Lab. | RLC Circuit Analysis | 라플라스 변환·테브난·노턴 정리를 이용한 RLC 회로 해석 | [PDF](reports/Electronic/RLC%20Circuit%20Analysis.pdf) |
 | Electronic Circuit Design and Lab. | Op-Amp and Low-Pass Filter Design | 보드선도 분석, OP-Amp 응용 회로와 저역통과필터 설계 | [PDF](reports/Electronic/Op-Amp%20and%20Low-Pass%20Filter%20Design.pdf) |
-
-## 개인 프로젝트
-
-| 프로젝트 | 설계 내용 | 자료 |
-|---|---|---|
-| Optuna 기반 OP-Amp 스펙 최적화 | TPE 탐색과 LTspice 측정을 이용한 2단 OP-Amp 사이징·보상 소자 최적화 | [Python 코드](projects/opamp-optimization/README.md) · [PDF](projects/opamp-optimization/results/Optuna%20Op-Amp%20Optimization.pdf) |
-| SRAM 기반 인공신경망(진행중) | 8T SRAM 기반 고정소수점 연산·온칩 학습·가중치 갱신 및 저장 | [설계 보고서 PDF](reports/CIM/8T%20SRAM%20On-Chip%20Learning.pdf) · [기획서 PDF](reports/CIM/SRAM-CIM%20Accelerator%20Proposal.pdf) |
