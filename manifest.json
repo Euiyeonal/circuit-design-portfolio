@@ -7,8 +7,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2889,
-      "sha256": "4d802675a6ffbfded9881f16e0ee8d44feec19c73123de3873e59fe63c37d4c0"
+      "bytes": 3117,
+      "sha256": "29bc1a499dbc48eae9971763bae21bba9f135d700ded9852ec36a71dc8126460"
     },
     {
       "path": "projects/opamp-optimization/.gitignore",
